@@ -1,0 +1,1513 @@
+[
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "affiliation_brute",
+    "expression": "grel:value.trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "1. Supprimer les espaces en début et fin (affiliation_brute)"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "affiliation_brute",
+    "expression": "grel:value.replace(/\\s+/, ' ')",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "2. Réduire les espaces multiples (affiliation_brute)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "baseColumnName": "affiliation_brute",
+    "expression": "grel:value.split(\",\")[0].trim()",
+    "onError": "set-to-blank",
+    "newColumnName": "structure",
+    "columnInsertIndex": 1,
+    "description": "3. Créer la colonne structure (premier segment avant la virgule)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "structure",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "SPARTHA Medical 1 Rue Eugène Boeckel 67000 Strasbourg France",
+          "SPARTHA Medical 1 Rue Eugène Boeckel Strasbourg 67000 France"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "SPARTHA Medical 1 Rue Eugène Boeckel 67000 Strasbourg France"
+      },
+      {
+        "from": [
+          "1 Institut National de la Santé et de la Recherche Médicale",
+          "1 Institut National de la Santé et de la Recherche Médicale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "1 Institut National de la Santé et de la Recherche Médicale"
+      },
+      {
+        "from": [
+          "Service d'Urgences (SAMU 67)",
+          "Service d’Urgences (SAMU 67)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d'Urgences (SAMU 67)"
+      },
+      {
+        "from": [
+          "67083 Strasbourg Cedex",
+          "67083 Strasbourg cedex"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "67083 Strasbourg Cedex"
+      },
+      {
+        "from": [
+          "Infrastructure Nationale de Protéomique ProFI – FR2048 67087 Strasbourg France",
+          "Infrastructure Nationale de Protéomique ProFI – FR2048 Strasbourg 67087 France"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Infrastructure Nationale de Protéomique ProFI – FR2048 67087 Strasbourg France"
+      },
+      {
+        "from": [
+          "UF 6963",
+          "Uf 6963"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "UF 6963"
+      },
+      {
+        "from": [
+          "Groupe Européen de Recherche sur les Prothèses Appliquées à la Chirurgie Vasculaire (GEPROVAS)",
+          "Groupe Européen de Recherche sur les Prothèses Appliquées à la Chirurgie Vasculaire (GEPROVAS)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Groupe Européen de Recherche sur les Prothèses Appliquées à la Chirurgie Vasculaire (GEPROVAS)"
+      },
+      {
+        "from": [
+          "ADYNMAT CNRS Consortium",
+          "ADYNMAT CNRS consortium"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ADYNMAT CNRS Consortium"
+      },
+      {
+        "from": [
+          "IRCAD (Research Institute Against Digestive Cancer)",
+          "Research Institute Against Digestive Cancer (IRCAD)",
+          "Research Institute against Digestive Cancer (IRCAD)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Research Institute against Digestive Cancer (IRCAD)"
+      },
+      {
+        "from": [
+          "Research Institute Against Digestive Cancer",
+          "Research Institute against Digestive Cancer"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Research Institute Against Digestive Cancer"
+      },
+      {
+        "from": [
+          "AIR&D",
+          "Air&D"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "AIR&D"
+      },
+      {
+        "from": [
+          "Department Of Biophysics And Nuclear Medicine",
+          "Department of Biophysics and Nuclear Medicine"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Department Of Biophysics And Nuclear Medicine"
+      },
+      {
+        "from": [
+          "CM2R (Memory Resource and Research Centre)",
+          "Memory Resource and Research Centre (CM2R)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "CM2R (Memory Resource and Research Centre)"
+      },
+      {
+        "from": [
+          "CM2R (Research and Resources Memory Centre)",
+          "Research and Resources Memory Centre (CM2R)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "CM2R (Research and Resources Memory Centre)"
+      },
+      {
+        "from": [
+          "Long-term Studies in Ecology and Evolution (SEE-Life) program of CNRS",
+          "Long‐Term Studies in Ecology and Evolution (SEE‐Life) program of CNRS"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Long-term Studies in Ecology and Evolution (SEE-Life) program of CNRS"
+      },
+      {
+        "from": [
+          "Department of Digestive and Visceral Surgery",
+          "Department of Visceral and Digestive Surgery"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Department of Visceral and Digestive Surgery"
+      },
+      {
+        "from": [
+          "Department of Gastroenterology and Hepatology",
+          "Department of Hepatology and Gastroenterology"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Department of Gastroenterology and Hepatology"
+      },
+      {
+        "from": [
+          "Gynecology and Obstetrics Department",
+          "Obstetrics and Gynecology Department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Obstetrics and Gynecology Department"
+      },
+      {
+        "from": [
+          "Department of Gynecology and Obstetrics",
+          "Department of Obstetrics and Gynecology"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Department of Gynecology and Obstetrics"
+      },
+      {
+        "from": [
+          "National School for Water and Environmental Engineering",
+          "National school for water and environmental engineering"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "National School for Water and Environmental Engineering"
+      },
+      {
+        "from": [
+          "Gynecology and Obstetrics",
+          "Obstetrics and Gynecology"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Obstetrics and Gynecology"
+      },
+      {
+        "from": [
+          "Hepato-Pancreato-Biliary Surgery and Liver Transplantation",
+          "Hepato-pancreato-biliary surgery and liver transplantation"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Hepato-Pancreato-Biliary Surgery and Liver Transplantation"
+      },
+      {
+        "from": [
+          "Strasbourg Institute of Parasitology and Tropical Pathology",
+          "Tropical Strasbourg Institute of Parasitology and tropical Pathology"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Strasbourg Institute of Parasitology and Tropical Pathology"
+      },
+      {
+        "from": [
+          "Medical Parasitology and Mycology Laboratory",
+          "Parasitology and Medical Mycology Laboratory"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Medical Parasitology and Mycology Laboratory"
+      },
+      {
+        "from": [
+          "National Institute of Applied Science",
+          "National institute of applied science"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "National Institute of Applied Science"
+      },
+      {
+        "from": [
+          "Unité Fonctionnelle de Bioinformatique Médicale Appliquée Au Diagnostic (UF7363)",
+          "Unité Fonctionnelle de Bioinformatique Médicale appliquée Au Diagnostic (UF7363)",
+          "Unité Fonctionnelle de Bioinformatique Médicale appliquée au diagnostic (UF7363)",
+          "Unité fonctionnelle de bioinformatique médicale appliquée au diagnostic (UF7363)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Unité Fonctionnelle de Bioinformatique Médicale Appliquée Au Diagnostic (UF7363)"
+      },
+      {
+        "from": [
+          "Institut National des Sciences Appliquées (INSA Strasbourg)",
+          "Institut National des Sciences Appliquées (INSA) Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut National des Sciences Appliquées (INSA Strasbourg)"
+      },
+      {
+        "from": [
+          "Centre de Référence des Maladies Autoimmunes Rares",
+          "Centre de référence des maladies autoimmunes rares"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre de référence des maladies autoimmunes rares"
+      },
+      {
+        "from": [
+          "Laboratoire de Biochimie et Biologie Moléculaire",
+          "Laboratoire de Biochimie et de Biologie Moléculaire",
+          "Laboratoire de biochimie et de biologie moléculaire"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire de Biochimie et de Biologie Moléculaire"
+      },
+      {
+        "from": [
+          "Service d'Immunologie Biologique",
+          "Service d’Immunologie Biologique"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d'Immunologie Biologique"
+      },
+      {
+        "from": [
+          "Tumor Biomechanics Lab",
+          "Tumor Biomechanics lab"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Tumor Biomechanics Lab"
+      },
+      {
+        "from": [
+          "Pôle de Médecine et Chirurgie Bucco-Dentaire",
+          "Pôle de Médecine et Chirurgie Bucco-Dentaire",
+          "Pôle de Médecine et Chirurgie Bucco‐Dentaire",
+          "Pôle de médecine et chirurgie Bucco-dentaire",
+          "Pôle de médecine et chirurgie bucco-dentaire"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Pôle de Médecine et Chirurgie Bucco-Dentaire"
+      },
+      {
+        "from": [
+          "Pôle de Médecine et Chirurgie Bucco-Dentaires",
+          "Pôle de Médecine et Chirurgie Bucco-dentaires",
+          "Pôle de Médecine et de Chirurgie bucco-dentaires",
+          "Pôle de médecine et chirurgie bucco-dentaires"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Pôle de Médecine et de Chirurgie bucco-dentaires"
+      },
+      {
+        "from": [
+          "Equipe Labellisée Ligue Contre le Cancer",
+          "Équipe labellisée Ligue contre le Cancer"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Equipe Labellisée Ligue Contre le Cancer"
+      },
+      {
+        "from": [
+          "Institut de Cancérologie Strasbourg Europe (ICANS)",
+          "Institut de Cancérologie Strasbourg Europe (ICANS) Strasbourg",
+          "Institut de cancérologie Strasbourg Europe (ICANS)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut de Cancérologie Strasbourg Europe (ICANS)"
+      },
+      {
+        "from": [
+          "Institut de Cancérologie Strasbourg Europe",
+          "Institut de Cancérologie Strasbourg Europe",
+          "Institut de cancérologie Strasbourg Europe"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut de Cancérologie Strasbourg Europe"
+      },
+      {
+        "from": [
+          ". Institut pour la Recherche des Cancers de l'appareil digestif (IRCAD)",
+          "Institut pour la Recherche des Cancers de l'appareil digestif (IRCAD)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": ". Institut pour la Recherche des Cancers de l'appareil digestif (IRCAD)"
+      },
+      {
+        "from": [
+          "Non-Invasive neuroModulation Center of Strasbourg (CEMNIS)",
+          "Non-invasive Neuromodulation Center of Strasbourg (CEMNIS)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Non-invasive Neuromodulation Center of Strasbourg (CEMNIS)"
+      },
+      {
+        "from": [
+          "CEMNIS – Centre de neuromodulation non invasive",
+          "CEMNIS – Centre de neuromodulation non invasive"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "CEMNIS – Centre de neuromodulation non invasive"
+      },
+      {
+        "from": [
+          "CIRCSom (International Research Center for ChronoSomnology) & Sleep Disorders Center",
+          "Sleep Disorders Center & CIRCSom (International Research Center for ChronoSomnology)",
+          "Sleep Disorders Center - CIRCSom (International Research Center for ChronoSomnology)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "CIRCSom (International Research Center for ChronoSomnology) & Sleep Disorders Center"
+      },
+      {
+        "from": [
+          "CIRCSom (International Research Center for ChronoSomnology)",
+          "International Research Center for ChronoSomnology (CIRCSom)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "CIRCSom (International Research Center for ChronoSomnology)"
+      },
+      {
+        "from": [
+          "Regional Center for Psychotraumatism Great East",
+          "Regional Great East Center for Psychotraumatism"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Regional Center for Psychotraumatism Great East"
+      },
+      {
+        "from": [
+          "Centre des troubles du sommeil - CIRCOM (Centre international de recherche en chrono-somnologie)",
+          "Centre des troubles du sommeil – CIRCOM (Centre international de recherche en chrono-somnologie)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre des troubles du sommeil - CIRCOM (Centre international de recherche en chrono-somnologie)"
+      },
+      {
+        "from": [
+          "Centre des troubles du sommeil (CIRCSom)",
+          "Centre des troubles du sommeil – CIRCSom"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre des troubles du sommeil (CIRCSom)"
+      },
+      {
+        "from": [
+          "Centre d’Investigation Clinique",
+          "Centre d’investigation clinique"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre d’investigation clinique"
+      },
+      {
+        "from": [
+          "Centre National de la Recherche Scientifique (CNRS",
+          "Centre National de la Recherche Scientifique (CNRS)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre National de la Recherche Scientifique (CNRS"
+      },
+      {
+        "from": [
+          "Centre de Référence des maladies rares orales et dentaires (O-Rares)",
+          "Centre de référence des maladies rares orales et dentaires O-Rares"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre de Référence des maladies rares orales et dentaires (O-Rares)"
+      },
+      {
+        "from": [
+          "Centre National de Référence Toxoplasmose - Pôle Sérologie",
+          "Centre National de Référence Toxoplasmose – Pôle Sérologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Centre National de Référence Toxoplasmose - Pôle Sérologie"
+      },
+      {
+        "from": [
+          "Service d’ORL et de Chirurgie Cervico-Faciale",
+          "Service d’ORL et de chirurgie cervico-faciale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d’ORL et de Chirurgie Cervico-Faciale"
+      },
+      {
+        "from": [
+          "Service d'ORL et chirurgie cervico-faciale",
+          "Service d’ORL et chirurgie cervico-faciale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d'ORL et chirurgie cervico-faciale"
+      },
+      {
+        "from": [
+          "Chest Diseases Department",
+          "Chest diseases department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Chest Diseases Department"
+      },
+      {
+        "from": [
+          "Service de Chirurgie Orthopédique et de Traumatologie",
+          "Service de chirurgie orthopédique et de traumatologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Chirurgie Orthopédique et de Traumatologie"
+      },
+      {
+        "from": [
+          "Institut de Chirurgie Minime Invasive Guidée Par l'Image",
+          "Institut de Chirurgie Minime Invasive Guidée par l’Image"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut de Chirurgie Minime Invasive Guidée par l’Image"
+      },
+      {
+        "from": [
+          "\"Institut de Génétique Médicale d'Alsace\"",
+          "Institut de Génétique Médicale d'Alsace",
+          "Institut de Génétique Médicale d’Alsace"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut de Génétique Médicale d’Alsace"
+      },
+      {
+        "from": [
+          "Service d'Anesthésie-Réanimation et Médecine Périopératoire",
+          "Service d’anesthésie-réanimation et médecine périopératoire"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d'Anesthésie-Réanimation et Médecine Périopératoire"
+      },
+      {
+        "from": [
+          "Département de Néphrologie-Dialyse-Transplantation",
+          "Département de néphrologie-dialyse-transplantation"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Département de Néphrologie-Dialyse-Transplantation"
+      },
+      {
+        "from": [
+          "Département de Neurologie",
+          "Département de neurologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Département de Neurologie"
+      },
+      {
+        "from": [
+          "Département de Pathologie",
+          "Département de pathologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Département de Pathologie"
+      },
+      {
+        "from": [
+          "Département de Santé Publique",
+          "Département de santé publique"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Département de Santé Publique"
+      },
+      {
+        "from": [
+          "Service de Physiologie et d’Explorations Fonctionnelles",
+          "Service de physiologie et d’explorations fonctionnelles"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Physiologie et d’Explorations Fonctionnelles"
+      },
+      {
+        "from": [
+          "Laboratoire de Diagnostic Génétique",
+          "Laboratoire de diagnostic génétique"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire de Diagnostic Génétique"
+      },
+      {
+        "from": [
+          "Laboratoires de Diagnostic Génétique",
+          "Laboratoires de diagnostic génétique"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoires de Diagnostic Génétique"
+      },
+      {
+        "from": [
+          "Ecole Nationale du Génie de l'Eau et de l'Environnement (ENGEES)",
+          "Ecole Nationale du Génie de l’Eau et de l’Environnement (ENGEES)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Ecole Nationale du Génie de l’Eau et de l’Environnement (ENGEES)"
+      },
+      {
+        "from": [
+          "Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES)",
+          "Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES) (Strasbourg",
+          "École Nationale du Génie de l’Eau et de l’Environnement de Strasbourg (ENGEES)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES)"
+      },
+      {
+        "from": [
+          "École Nationale du Génie et de l’Eau et de l’Environnement de Strasbourg",
+          "École nationale du génie de l'eau et de l'environnement de Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "École Nationale du Génie et de l’Eau et de l’Environnement de Strasbourg"
+      },
+      {
+        "from": [
+          "Office de Génie Ecologique - O.G.E.",
+          "Office de Génie Écologique - O.G.E ."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Office de Génie Écologique - O.G.E ."
+      },
+      {
+        "from": [
+          "Service de Physiologie et Explorations Fonctionnelles",
+          "Service de Physiologie et explorations fonctionnelles",
+          "Service de physiologie et explorations fonctionnelles"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Physiologie et Explorations Fonctionnelles"
+      },
+      {
+        "from": [
+          "Service de Maladies Infectieuses et Tropicales",
+          "Service de maladies infectieuses et tropicales"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de maladies infectieuses et tropicales"
+      },
+      {
+        "from": [
+          "Institut National de La Santé Et de La Recherche Médicale (INSERM)",
+          "Institut national de la santé et de la recherche médicale (INSERM)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut National de La Santé Et de La Recherche Médicale (INSERM)"
+      },
+      {
+        "from": [
+          "Laboratoire de Parasitologie et Mycologie Médicale",
+          "Laboratoire de Parasitologie et de Mycologie Médicale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire de Parasitologie et Mycologie Médicale"
+      },
+      {
+        "from": [
+          "Service de Psychiatrie de l'Enfant et de l'Adolescent",
+          "Service de psychiatrie de l’enfant et de l’adolescent"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de psychiatrie de l’enfant et de l’adolescent"
+      },
+      {
+        "from": [
+          "EUROMETROPOLE DE STRASBOURG",
+          "Eurométropole de Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "EUROMETROPOLE DE STRASBOURG"
+      },
+      {
+        "from": [
+          "Fédération de Médecine Translationnelle de Strasbourg",
+          "Fédération de médecine translationnelle de Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Fédération de Médecine Translationnelle de Strasbourg"
+      },
+      {
+        "from": [
+          "Infrastructure Nationale de Protéomique ProFI - FR2048",
+          "Infrastructure Nationale de Protéomique ProFI – FR2048",
+          "Infrastructure Nationale de Protéomique ProFI ─ FR2048"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Infrastructure Nationale de Protéomique ProFI - FR2048"
+      },
+      {
+        "from": [
+          "Institut Universitaire de France (IUF)",
+          "Institut universitaire de France (IUF)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut Universitaire de France (IUF)"
+      },
+      {
+        "from": [
+          "Hôpitaux Universitaires de Strasbourg (HUS)",
+          "Hôpitaux universitaires de Strasbourg (HUS)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Hôpitaux Universitaires de Strasbourg (HUS)"
+      },
+      {
+        "from": [
+          "Hopitaux Universitaires de Strasbourg",
+          "Hôpitaux Universitaires de Strasbourg",
+          "Hôpitaux universitaires de Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Hôpitaux Universitaires de Strasbourg"
+      },
+      {
+        "from": [
+          "ICAM site de Strasbourg-Europe",
+          "Icam site de Strasbourg-Europe"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Icam site de Strasbourg-Europe"
+      },
+      {
+        "from": [
+          "Infrastructure Nationale de Protéomique ProFI-FR2048",
+          "Infrastructure Nationale de Protéomique ProFIFR2048",
+          "Infrastructure Nationale de Protéomique ProFI—FR2048",
+          "Infrastructure Nationale de Protéomique ProFI−FR2048",
+          "Infrastructure Nationale de Protéomique ProFI─FR2048"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Infrastructure Nationale de Protéomique ProFI─FR2048"
+      },
+      {
+        "from": [
+          "Institut de Médecine Légale",
+          "Institut de médecine légale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut de Médecine Légale"
+      },
+      {
+        "from": [
+          "Service de Médecine Intensive-Réanimation",
+          "Service de médecine intensive-réanimation"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Médecine Intensive-Réanimation"
+      },
+      {
+        "from": [
+          "Laboratoire de Virologie",
+          "Laboratoire de virologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire de Virologie"
+      },
+      {
+        "from": [
+          "Service de Réanimation Médicale",
+          "Service de Réanimation médicale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Réanimation Médicale"
+      },
+      {
+        "from": [
+          "Service de Néphrologie",
+          "Service de néphrologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Néphrologie"
+      },
+      {
+        "from": [
+          "Service de Neurologie",
+          "Service de neurologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Neurologie"
+      },
+      {
+        "from": [
+          "Unité de Neuropsychologie",
+          "Unité de neuropsychologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Unité de neuropsychologie"
+      },
+      {
+        "from": [
+          "Service de Pneumologie",
+          "Service de pneumologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de pneumologie"
+      },
+      {
+        "from": [
+          "Pôle de Psychiatrie",
+          "Pôle de psychiatrie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Pôle de psychiatrie"
+      },
+      {
+        "from": [
+          "Service de Santé Publique",
+          "Service de santé Publique",
+          "Service de santé publique"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de santé publique"
+      },
+      {
+        "from": [
+          "Service de Rhumatologie",
+          "Service de rhumatologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service de Rhumatologie"
+      },
+      {
+        "from": [
+          "Infectious Diseases Department",
+          "Infectious Diseases department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Infectious Diseases department"
+      },
+      {
+        "from": [
+          "Emergency Department",
+          "Emergency department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Emergency Department"
+      },
+      {
+        "from": [
+          "Department of Hematology",
+          "Department of hematology"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Department of Hematology"
+      },
+      {
+        "from": [
+          "Department of Medical Oncology",
+          "Department of medical oncology"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Department of Medical Oncology"
+      },
+      {
+        "from": [
+          "Neurology Department",
+          "Neurology department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Neurology Department"
+      },
+      {
+        "from": [
+          "Pediatric Onco-Hematology Department",
+          "Pediatric Onco-hematology Department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Pediatric Onco-Hematology Department"
+      },
+      {
+        "from": [
+          "Pathology Department",
+          "Pathology department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Pathology Department"
+      },
+      {
+        "from": [
+          "Radiotherapy Department",
+          "Radiotherapy department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Radiotherapy Department"
+      },
+      {
+        "from": [
+          "Rheumatology Department",
+          "Rheumatology department"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rheumatology Department"
+      },
+      {
+        "from": [
+          "Laboratoire d'Hématologie",
+          "Laboratoire d’hématologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire d'Hématologie"
+      },
+      {
+        "from": [
+          "Service d'Hépato-Gastroentérologie",
+          "Service d'Hépato-gastroentérologie",
+          "Service d'hépato-gastroentérologie",
+          "Service d’Hépato-gastroentérologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d'hépato-gastroentérologie"
+      },
+      {
+        "from": [
+          "Groupe d'imagerie médicale MIM",
+          "MIM Groupe d'Imagerie Médicale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "MIM Groupe d'Imagerie Médicale"
+      },
+      {
+        "from": [
+          "Pole d'imagerie médicale",
+          "Pôle d'imagerie Médicale",
+          "Pôle d'imagerie médicale",
+          "Pôle d’imagerie médicale"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Pôle d'imagerie Médicale"
+      },
+      {
+        "from": [
+          "Laboratoire d'Immunologie",
+          "Laboratoire d'immunologie",
+          "Laboratoire d’Immunologie"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire d'Immunologie"
+      },
+      {
+        "from": [
+          "Laboratoire d'ImmunoRhumatologie Moléculaire",
+          "Laboratoire d’ImmunoRhumatologie Moléculaire"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Laboratoire d'ImmunoRhumatologie Moléculaire"
+      },
+      {
+        "from": [
+          "Service d'ORL",
+          "Service d’ORL"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service d’ORL"
+      },
+      {
+        "from": [
+          "Etablissement Français du Sang - Grand Est",
+          "Etablissement Français du Sang Grand Est"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Etablissement Français du Sang - Grand Est"
+      },
+      {
+        "from": [
+          "Le Trait d'Union",
+          "Le Trait d’Union"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Le Trait d'Union"
+      },
+      {
+        "from": [
+          "EMOI-TC Service",
+          "EMOI-TC service",
+          "Service EMOI-TC"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Service EMOI-TC"
+      },
+      {
+        "from": [
+          "Epilepsy Unit \"Francis Rohmer",
+          "Epilepsy Unit \"Françis Rohmer\""
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Epilepsy Unit \"Francis Rohmer"
+      },
+      {
+        "from": [
+          "Physiologie et Explorations Fonctionnelles Musculaires",
+          "Physiologie et explorations fonctionnelles musculaires"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Physiologie et Explorations Fonctionnelles Musculaires"
+      },
+      {
+        "from": [
+          "INSA Strasbourg ( France)",
+          "INSA Strasbourg Strasbourg France"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "INSA Strasbourg ( France)"
+      },
+      {
+        "from": [
+          "IRCAD France",
+          "Ircad France"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Ircad France"
+      },
+      {
+        "from": [
+          "GEPROMED",
+          "Gepromed"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Gepromed"
+      },
+      {
+        "from": [
+          "Hematology Laboratory",
+          "Hematology laboratory"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Hematology Laboratory"
+      },
+      {
+        "from": [
+          "University Hospital of Strasbourg",
+          "University hospital of Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "University Hospital of Strasbourg"
+      },
+      {
+        "from": [
+          "Strasbourg University Hospital",
+          "University Hospital Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Strasbourg University Hospital"
+      },
+      {
+        "from": [
+          "Institut Hospitalo-Universitaire (IHU)",
+          "Institut hospitalo-universitaire (IHU)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institut Hospitalo-Universitaire (IHU)"
+      },
+      {
+        "from": [
+          "IHU-Strasbourg (Institut Hospitalo-Universitaire)",
+          "IHU-Strasbourg (institut hospitalo-universitaire)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "IHU-Strasbourg (Institut Hospitalo-Universitaire)"
+      },
+      {
+        "from": [
+          "ICAM Strasbourg-Europe",
+          "Icam Strasbourg-Europe"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ICAM Strasbourg-Europe"
+      },
+      {
+        "from": [
+          "IHU Strasbourg - Institute of Image-Guided Surgery",
+          "IHU Strasbourg -Institute of Image-Guided Surgery",
+          "Institute of Image-Guided Surgery (IHU Strasbourg)",
+          "Institute of Image-Guided Surgery - IHU Strasbourg"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institute of Image-Guided Surgery (IHU Strasbourg)"
+      },
+      {
+        "from": [
+          "INRIA",
+          "Inria"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Inria"
+      },
+      {
+        "from": [
+          "INSERM UMR-S1109",
+          "INSERM UMRS-1109",
+          "INSERM UMR_S1109"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "INSERM UMR_S1109"
+      },
+      {
+        "from": [
+          "SPARTHA Medical",
+          "Spartha Medical"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "SPARTHA Medical"
+      },
+      {
+        "from": [
+          "MIMESIS",
+          "Mimesis"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "MIMESIS"
+      },
+      {
+        "from": [
+          "Poly-D-Tech",
+          "Poly-Dtech"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Poly-Dtech"
+      },
+      {
+        "from": [
+          "P.S.Institut",
+          "PSInstitut"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "PSInstitut"
+      },
+      {
+        "from": [
+          "SOPREMA",
+          "Soprema"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Soprema"
+      }
+    ],
+    "description": "4. Regroupement key collision / fingerprint (128 groupes)"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "structure",
+    "expression": "grel:if(value.find(/(?i)\\bIHU\\b|image[- ]guided surgery|chirurgie guid[ée]e par l.image/).length() > 0, \"IHU Strasbourg\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "5.1 Regroupement manuel -> IHU Strasbourg"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "structure",
+    "expression": "grel:if(value.find(/(?i)^(?:HUS\\b|CHU Strasbourg|h[ôo]pitaux universitaires? de strasbourg|strasbourg university hospital|university hospitals? of strasbourg)/).length() > 0, \"Hôpitaux universitaires de Strasbourg\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "5.2 Regroupement manuel -> Hôpitaux universitaires de Strasbourg"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "structure",
+    "expression": "grel:if(value.find(/(?i)^INSA Strasbourg|institut national des sciences appliqu[ée]es.*strasbourg/).length() > 0, \"INSA Strasbourg\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "5.3 Regroupement manuel -> INSA Strasbourg"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "structure",
+    "expression": "grel:if(value.find(/(?i)\\bIRCAD\\b|research institute against digestive cancer|institut de recherche contre les cancers de l.appareil digestif/).length() > 0, \"IRCAD\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "5.4 Regroupement manuel -> IRCAD"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "structure",
+    "expression": "grel:if(value.find(/(?i)^idip\\b/).length() > 0, \"Idip – Institut de développement et d'innovation pédagogiques\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "5.5 Regroupement manuel -> Idip – Institut de développement et d'innovation pédagogiques"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "rattachee_unistra_par_openalex",
+          "columnName": "rattachee_unistra_par_openalex",
+          "expression": "value",
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "False",
+                "l": "False"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false,
+          "invert": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "baseColumnName": "affiliation_brute",
+    "expression": "grel:if(value.find(/(?i)universit[eéy] (?:de |of )?strasbourg|unistra|univ\\.? ?strasbourg|\\bidip\\b/).length() > 0, \"Unistra\", if(value.find(/(?i)\\bHUS\\b|\\bCHU\\b|h[ôo]pitaux universitaires|university hospital|\\bINSA\\b|\\bIRCAD\\b/).length() > 0, \"pas Unistra\", \"à vérifier\"))",
+    "onError": "set-to-blank",
+    "newColumnName": "decision",
+    "columnInsertIndex": 2,
+    "description": "6. Créer la colonne decision (Unistra / pas Unistra / à vérifier)"
+  }
+]
