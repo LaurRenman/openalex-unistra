@@ -1,0 +1,27 @@
+﻿discipline_fr,articles,citations_moyenne,citations_mediane,indice_normalise_moyen,fwci_moyen_openalex,fwci_median_openalex,part_top10_monde_%
+Médecine,1271.0,12.47,4.0,3.21,3.03,0.99,22.19
+Physique et astronomie,1082.0,28.05,11.0,3.16,3.44,1.35,27.36
+Sciences sociales,937.0,1.88,0.0,0.84,0.91,0.0,8.96
+Arts et humanités,597.0,0.65,0.0,0.75,1.12,0.0,6.37
+"Biochimie, génétique, biologie mol.",541.0,11.04,6.0,1.39,1.66,0.78,18.11
+Science des matériaux,488.0,9.9,6.0,0.98,1.03,0.62,8.81
+Chimie,474.0,8.71,4.0,1.22,1.29,0.69,14.14
+Ingénierie,425.0,11.12,6.0,1.61,1.66,0.83,14.35
+Environnement,305.0,10.37,6.0,1.62,2.59,1.01,17.05
+Sciences de la Terre,262.0,6.71,4.0,1.27,1.57,1.12,15.65
+Agronomie et biologie,256.0,9.62,5.0,1.93,2.65,1.41,28.12
+Mathématiques,204.0,6.64,4.0,1.75,1.93,1.0,21.08
+Neurosciences,164.0,9.74,5.0,1.58,1.65,0.84,18.9
+Immunologie et microbiologie,152.0,7.46,5.0,1.46,1.75,1.13,17.76
+Économie et finance,150.0,6.06,2.0,1.53,1.64,0.46,17.33
+Informatique,143.0,9.7,5.0,1.66,1.6,0.84,18.88
+Gestion,142.0,7.16,2.0,2.06,1.96,0.59,19.72
+Psychologie,126.0,6.62,3.0,1.74,1.92,1.06,20.63
+Énergie,103.0,16.57,9.0,1.5,1.51,0.74,17.48
+Odontologie,82.0,7.52,3.5,2.25,2.5,1.52,21.95
+"Pharmacologie, toxicologie",54.0,9.39,5.0,1.85,1.6,0.96,16.67
+Génie chimique,48.0,11.52,6.0,1.18,1.09,0.58,12.5
+Sciences de la décision,48.0,7.02,3.0,1.34,1.48,0.93,18.75
+Professions de santé,32.0,4.78,2.0,1.5,1.48,0.96,25.0
+Médecine vétérinaire,5.0,21.0,2.0,6.98,8.5,1.61,20.0
+Soins infirmiers,2.0,0.0,0.0,0.0,0.0,0.0,0.0
