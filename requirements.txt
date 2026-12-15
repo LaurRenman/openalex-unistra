@@ -1,0 +1,5 @@
+requests>=2.31
+pandas>=2.1
+pyarrow>=14
+matplotlib>=3.8
+markdown>=3.5
