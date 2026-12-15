@@ -1,0 +1,151 @@
+id	label	weight<Publications>	score<FWCI moyen>
+1	Université de Strasbourg	14288	1.34
+2	Centre National de la Recherche Scientifique	5844	1.77
+3	Inserm	1793	2.31
+4	Hôpitaux Universitaires de Strasbourg	1352	2.06
+5	Université de Lorraine	1220	1.01
+6	Université de Haute-Alsace	791	0.91
+7	Université Paris Cité	579	2.75
+8	Sorbonne Université	518	1.89
+9	Université Paris-Saclay	444	2.06
+10	Assistance Publique – Hôpitaux de Paris	430	2.69
+11	Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement	419	2.09
+12	Aix-Marseille Université	372	1.58
+13	Institut Universitaire de France	303	1.93
+14	Lyon 1 Université	292	2.03
+15	Université de Montpellier	285	2.36
+16	Commissariat à l'Énergie Atomique et aux Énergies Alternatives	284	1.91
+17	Université de Lille	272	2.43
+18	Université Grenoble Alpes	257	1.93
+19	Nantes Université	229	2.01
+20	Hôpital Civil, Strasbourg	227	2.94
+21	Institut National des Sciences Appliquées de Strasbourg	227	1.46
+22	Université de Bordeaux	222	2.3
+23	Institut de Sciences des Matériaux de Mulhouse	213	1.5
+24	Ecole Nationale du Génie de l'Eau et de l'Environnement de Strasbourg (ENGEES)	209	1.46
+25	Institut de Recherche pour le Développement	198	2.08
+26	Centre Hospitalier Universitaire de Lille	194	2.68
+27	Hôpital d'Hautepierre	190	1.27
+28	Institut de Chirurgie Guidée par l'Image	176	4.25
+29	Hospices Civils de Lyon	173	2.59
+30	Université de Toulouse	167	1.86
+31	Pitié-Salpêtrière Hospital	165	2.95
+32	Université Côte d'Azur	159	2.91
+33	Université Paris Sciences et Lettres	158	2.4
+34	Université de Rennes	144	1.85
+35	Université de Lyon	140	2.25
+36	Université Toulouse III - Paul Sabatier	135	2.22
+37	Institut de Cancérologie Strasbourg	134	1.49
+38	Centre Hospitalier Universitaire de Nantes	134	3.32
+39	Centre Hospitalier Universitaire de Bordeaux	130	3.87
+40	Institut national de recherche en sciences et technologies du numérique	125	2.19
+41	Université de Franche-Comté	123	0.9
+42	Chinese Academy of Sciences	120	3.04
+43	Université Clermont Auvergne	116	2.86
+44	Centre Hospitalier Universitaire de Montpellier	116	3.35
+45	Centre Hospitalier Universitaire de Toulouse	114	3.01
+46	Université de Reims Champagne-Ardenne	109	1.16
+47	Institut National de Recherches Archéologiques Préventives	107	0.89
+48	Institut National de Physique Nucléaire et de Physique des Particules	107	1.09
+49	Université catholique de l'ouest	107	0.24
+50	Technical University of Munich	104	2.83
+51	Université de Rouen Normandie	104	2.66
+52	Université Paris-Est Créteil	103	2.42
+53	Centre Hospitalier Régional et Universitaire de Nancy	98	2.94
+54	University of Freiburg	98	2.42
+55	Karlsruhe Institute of Technology	95	2.21
+56	Assistance Publique Hôpitaux de Marseille	94	1.96
+57	AgroParisTech	93	2.94
+58	University of Oxford	92	2.83
+59	CEA Paris-Saclay	91	1.02
+60	University of Cambridge	91	3.31
+61	Institut de Recherche contre les Cancers de l’Appareil Digestif	90	2.05
+62	École Normale Supérieure de Lyon	90	1.61
+63	Université de Tours	90	2.29
+64	Centre Hospitalier Universitaire de Clermont-Ferrand	90	4.14
+65	Centre Hospitalier Universitaire de Grenoble	87	2.24
+66	Centre Hospitalier Universitaire de Rouen	87	3.6
+67	University of Geneva	87	2.9
+68	Institut Pasteur	85	2.68
+69	Université de Poitiers	84	1.51
+70	Centre Hospitalier Universitaire de Besançon	84	2.22
+71	Université Savoie Mont Blanc	83	1.57
+72	CEA Paris-Saclay - Etablissement de Saclay	82	0.94
+73	University of Lausanne	81	1.43
+74	Hôpital Cochin	81	2.91
+75	Centre Hospitalier Universitaire de Rennes	80	3.45
+76	Hôpital Bichat-Claude-Bernard	79	3.17
+77	Centre Hospitalier Universitaire de Tours	79	2.7
+78	CHU Dijon Bourgogne	79	2.14
+79	Université de Bourgogne	79	1.61
+80	University College London	79	4.09
+81	Université Libre de Bruxelles	77	1.93
+82	University of Padua	77	2.68
+83	University of Groningen	76	2.94
+84	Consejo Superior de Investigaciones Científicas	75	2.2
+85	Université de Caen Normandie	74	1.73
+86	Hôpitaux Universitaires Henri-Mondor	74	2.93
+87	Université de Versailles Saint-Quentin-en-Yvelines	73	1.72
+88	Université Paris Nanterre	73	1.35
+89	Hôpital de la Timone	71	3.37
+90	Heidelberg University	71	2.41
+91	Centre Inria de l'Université de Lorraine	70	1.28
+92	Hôpital Saint-Louis	70	6.43
+93	École Polytechnique Fédérale de Lausanne	69	2.71
+94	École Pratique des Hautes Études	69	2.66
+95	Institut de physique du globe de Paris	69	2.04
+96	Université de Nantes	69	2.49
+97	ETH Zurich	69	2.47
+98	Muséum national d'Histoire naturelle	68	2.4
+99	Laboratoire de Physique des 2 Infinis Irène Joliot-Curie	68	1.02
+100	Agostino Gemelli University Polyclinic	67	2.98
+101	The University of Tokyo	67	2.04
+102	Observatoire de Paris	67	2.7
+103	Ludwig-Maximilians-Universität München	67	2.76
+104	Établissement Français du Sang	67	1.68
+105	Bicêtre Hospital	67	3.16
+106	Centre Hospitalier Universitaire d'Angers	67	2.32
+107	Université d'Angers	65	1.7
+108	Institut des Sciences de la Terre	64	1.61
+109	Centre Hospitalier Universitaire de Poitiers	64	4.7
+110	Collège de France	64	1.53
+111	KU Leuven	63	5.18
+112	Hôpital Necker-Enfants Malades	62	3.25
+113	University of Pisa	62	2.86
+114	Université Sorbonne Paris Nord	62	1.57
+115	University of Bologna	61	1.85
+116	Université de Picardie Jules Verne	61	1.2
+117	Université de Bretagne Occidentale	60	1.9
+118	École Normale Supérieure - PSL	60	1.88
+119	Sapienza University of Rome	60	3.3
+120	Centre Hospitalier Universitaire Henri-Mondor	59	3.12
+121	Centre Hospitalier Universitaire de Reims	59	1.84
+122	Université Paris 1 Panthéon-Sorbonne	58	1.73
+123	University of Toronto	58	4.22
+124	Université Gustave Eiffel	58	2.01
+125	Normandie Université	57	2.11
+126	University of Basel	57	8.52
+127	University of Copenhagen	56	4.01
+128	University of Zurich	55	2.77
+129	Hôpital Européen Georges-Pompidou	55	1.73
+130	Université Rennes 1	54	1.03
+131	Max Planck Institute for Astronomy	54	2.51
+132	Centre Hospitalier Universitaire de Nice	53	3.75
+133	Centre de recherches juridiques de Franche-Comté	53	0.01
+134	Ghent University	52	3.34
+135	University of Liège	52	1.13
+136	Institut du Cerveau	52	3.17
+137	University of Manchester	51	4.02
+138	Observatoire de la Côte d’Azur	51	2.0
+139	Universitat Autònoma de Barcelona	51	3.94
+140	National Research Council	51	2.39
+141	Institut Gustave Roussy	50	2.48
+142	Maison des Sciences de l'Homme Mondes	50	0.26
+143	UCLouvain	50	1.06
+144	Laboratoire d’Astrophysique de Marseille	50	2.15
+145	Institut polytechnique de Grenoble	50	1.71
+146	Lund University	50	1.61
+147	Université de Limoges	49	0.96
+148	University of Turin	49	2.08
+149	Centre Hospitalier Universitaire de Caen Normandie	49	4.94
+150	Hôpital Lariboisière	49	3.56
