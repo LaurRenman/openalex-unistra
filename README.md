@@ -1,21 +1,19 @@
-# Que publie l'Université de Strasbourg ? Une analyse à partir de données ouvertes
+# Université de Strasbourg : 10 996 ou 14 807 publications ?
 
-## Les principaux résultats
+**Combien de publications l'Université de Strasbourg a-t-elle produites en 2024 et 2025 ?** 10 996 si l'on ne compte que celles rattachées directement à son nom. 14 807 si l'on ajoute celles rattachées seulement à ses laboratoires.
 
-1. **Environ 7 400 publications par an, dans toutes les disciplines.** L'université publie surtout en sciences sociales, en médecine, en arts et humanités et en physique : c'est une université généraliste, pas spécialisée.
-2. **Deux publications sur trois sont en libre accès (68 %), mais pas partout.** C'est le cas de plus de 85 % des publications en physique et en mathématiques, et de moins d'une sur deux en sciences sociales et en gestion.
-3. **Les articles sont cités deux fois plus que la moyenne mondiale de leur discipline.** 17 % d'entre eux figurent parmi les 10 % les plus cités au monde, alors qu'on en attendrait 10 %. Ce résultat tient en partie à quelques articles très cités : sans les grandes collaborations internationales, l'écart à la moyenne mondiale tombe à 1,6 fois.
-4. **Plus de quatre publications sur dix (42 %) ont un co-auteur étranger.** L'Allemagne est le premier partenaire, et le CNRS co-signe 41 % des publications.
-5. **Une partie de la production n'est pas comptée.** 2 268 libellés d'adresse qui citent Strasbourg ne sont reliés à aucune structure de l'université, dont 55 qui la désignent pourtant. Et selon le périmètre retenu, on compte 10 996 ou 14 807 publications, soit 35 % d'écart.
+3 811 publications d'écart, pour la même université, les mêmes années et la même base de données. Or ce sont des chiffres de ce type qui alimentent les classements et les évaluations.
 
-## Pourquoi ces résultats comptent
+J'ai voulu voir ce qu'ils cachent :
 
-Ces chiffres servent à prendre des décisions et à évaluer l'université. Ils intéressent plusieurs publics :
+- **Deux fois plus citée que la moyenne mondiale…** en bonne partie grâce à quelques articles stars. Plus de la moitié des articles restent sous cette moyenne.
+- **68 % des publications en libre accès.** Plus de 85 % en physique, moins d'une sur deux en sciences sociales.
+- **149 pays partenaires**, l'Allemagne en tête.
+- **55 adresses « fantômes ».** Un nom ou un e-mail @unistra.fr y trahit l'université, mais la base ne fait pas le lien.
 
-- **La direction de l'université** les utilise pour son auto-évaluation (Hcéres), ses dossiers de financement et sa place dans les classements internationaux, qui reposent en grande partie sur le nombre de publications et de citations. Un périmètre mal défini ou des publications non attribuées modifient directement ces résultats. Le point 5 est donc le plus important : **avant de comparer, il faut s'assurer que l'on compte bien.**
-- **Les équipes de science ouverte et les bibliothèques** voient où concentrer leurs efforts. L'écart de libre accès entre disciplines (point 2) montre que l'accompagnement au dépôt en archive ouverte (HAL) serait le plus utile en sciences sociales et en gestion.
-- **Les relations internationales** disposent d'une carte des partenaires réels (point 4), utile pour choisir les coopérations à renforcer, par exemple dans le réseau transfrontalier Eucor.
-- **Les chercheurs**, enfin, ont intérêt à écrire leur affiliation de façon complète et standard. Sinon, leurs publications risquent de ne pas être comptées pour l'université (point 5).
+![Carte des institutions qui publient avec Strasbourg](outputs/figures/07_carte_vosviewer_institutions.png)
+
+*Avec qui Strasbourg publie : chaque cercle est une institution, chaque couleur une famille de partenaires.*
 
 ## Le projet
 
@@ -73,7 +71,7 @@ Le nombre de fois qu'un article est cité par d'autres chercheurs donne une idé
 - La médecine et la physique dépassent largement la moyenne mondiale. Ce score est toutefois tiré vers le haut par quelques articles très cités, souvent issus de grandes collaborations internationales.
 - Les sciences sociales et les humanités sont sous la moyenne. Elles publient davantage en français et sous forme de livres, que les bases de données comptent mal. Leur score sous-estime donc leur influence réelle.
 
-J'ai calculé ce score moi-même. Je l'ai ensuite comparé à l'indicateur officiel d'OpenAlex, le FWCI. Les deux sont proches (1,85 contre 2,01), ce qui valide la méthode.
+J'ai calculé ce score moi-même. Je l'ai ensuite comparé à l'indicateur officiel d'OpenAlex, le FWCI. Les deux sont proches (1,85 contre 2,01) : les deux calculs sont cohérents, même si l'écart peut être plus grand dans une discipline donnée.
 
 ### 4. Des collaborations surtout européennes
 
@@ -83,7 +81,7 @@ L'Allemagne est le premier pays partenaire, devant les États-Unis, l'Italie, le
 
 ![Institutions partenaires](outputs/figures/06_institutions_cosignataires.png)
 
-Le CNRS co-signe 4 publications sur 10, parce que la plupart des laboratoires strasbourgeois sont communs à l'université et au CNRS. Viennent ensuite l'Inserm et les Hôpitaux universitaires de Strasbourg.
+Le CNRS est nommé sur 4 publications sur 10, parce que beaucoup de laboratoires strasbourgeois sont communs à l'université et au CNRS. En comptant aussi ces laboratoires communs, sa part monte à environ deux sur trois. Viennent ensuite l'Inserm et les Hôpitaux universitaires de Strasbourg.
 
 ### 5. La carte des collaborations (VOSviewer)
 
@@ -106,7 +104,7 @@ Pour attribuer une publication à l'université, OpenAlex lit l'adresse écrite 
 
 - Sur **12 228** libellés d'adresse qui mentionnent Strasbourg, **2 268** ne sont reliés à aucune structure de l'université.
 - Après nettoyage dans OpenRefine (regroupement des variantes d'écriture et classement), la plupart s'avèrent être des partenaires, comme les hôpitaux, l'IRCAD ou l'INSA. D'autres sont trop vagues pour conclure, comme « Strasbourg » tout seul.
-- **55 libellés renvoient pourtant à l'université** sans lui être attribués : 8 la nomment explicitement et 47 ne la signalent que par une adresse e-mail en « @unistra.fr ». Ce sont des publications probablement « oubliées » dans les comptes de l'université. Pour les 47 cas où seul l'e-mail signale l'université, c'est un indice, pas une preuve : ils doivent être vérifiés.
+- **55 libellés renvoient pourtant à l'université** sans que la base fasse le lien : 8 la nomment explicitement et 47 ne la signalent que par une adresse e-mail en « @unistra.fr ». Les 60 publications concernées sont bien comptées dans les 14 807, grâce à une autre adresse ou à un autre auteur. C'est le lien entre l'auteur et l'université qui manque, ce qui fausserait une analyse par auteur ou par laboratoire. Pour les 47 cas où seul l'e-mail signale l'université, c'est un indice, pas une preuve : ils doivent être vérifiés.
 
 *Les adresses e-mail des chercheurs ont été masquées dans les fichiers publiés. Seul le domaine (@unistra.fr, @inserm.fr…) est conservé.*
 
@@ -140,8 +138,11 @@ Les résultats sont résumés dans une [note de deux pages](outputs/note_de_synt
 
 ## Limites
 
-- **Le périmètre change tout.** Avec les seules publications signées « Université de Strasbourg », on en compte 10 996. Avec ses laboratoires, on arrive à 14 807. Ce choix doit être fixé avant toute comparaison.
+- **Le périmètre change tout.** Avec les seules publications qu'OpenAlex rattache directement à l'université, on en compte 10 996. Avec ses laboratoires, on arrive à 14 807. Certains de ces laboratoires sont partagés avec d'autres universités, comme les Archives Henri-Poincaré avec la Lorraine : le chiffre large contient donc aussi des travaux faits ailleurs. Ce choix doit être fixé avant toute comparaison.
 - **OpenAlex n'est pas exhaustif.** Les livres, les publications en français et les sciences humaines y sont moins bien couverts.
+- **Les chiffres sont une photo du 14 décembre 2026.** OpenAlex corrige sa base en continu : le 28 décembre 2026, la même requête donnait 14 462 publications (10 923 au sens strict).
+- **Les très longues listes d'auteurs sont tronquées.** Pour 488 publications, seuls les 100 premiers auteurs sont fournis. Les nombres par pays et par institution sont donc des minimums.
+- **Le nettoyage ne porte que sur les publications déjà trouvées.** Il ne permet pas de repérer celles qu'OpenAlex aurait entièrement manquées.
 - **Les citations de 2025 sont encore peu nombreuses** : les chiffres d'impact de 2025 sont provisoires.
 - **Les moyennes sont sensibles aux valeurs extrêmes.** Quelques articles très cités les font monter. C'est pourquoi la médiane et la part dans le top 10 % sont aussi données.
 
